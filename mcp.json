@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "wapliss": {
+      "httpUrl": "https://wapliss.com/mcp/v1"
+    }
+  }
+}
